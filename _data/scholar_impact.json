@@ -5,12 +5,12 @@
     "scholar_url": "https://scholar.google.com/citations?user=UdXzuvkAAAAJ&hl=en&pagesize=100"
   },
   "summary": {
-    "total_citations": 96,
+    "total_citations": 99,
     "h_index": 2,
     "i10_index": 2,
     "paper_count": 7,
-    "updated": "2026-11-21",
-    "updated_at_utc": "2026-11-21T19:18:56+00:00",
+    "updated": "2026-12-11",
+    "updated_at_utc": "2026-12-12T05:53:48+00:00",
     "source": "Google Scholar public profile"
   },
   "history": [
@@ -77,14 +77,18 @@
     {
       "date": "2026-11-21",
       "total_citations": 96
+    },
+    {
+      "date": "2026-12-11",
+      "total_citations": 99
     }
   ],
-  "chart_points": "0,60 20,60 40,53 60,53 80,51 100,50 120,38 140,31 160,31 180,27 200,27 220,27 240,15 260,12 280,12 300,10",
+  "chart_points": "0,60 19,60 38,54 56,54 75,52 94,51 112,40 131,33 150,33 169,30 188,30 206,30 225,19 244,16 262,16 281,15 300,10",
   "top_paper": {
-    "title": "Prompt-based adaptation in large-scale vision models: A survey",
-    "citations": 49,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UdXzuvkAAAAJ&pagesize=100&citation_for_view=UdXzuvkAAAAJ:9yKSN-GCB0IC",
-    "citation_id": "UdXzuvkAAAAJ:9yKSN-GCB0IC",
+    "title": "Agent harness engineering: A survey",
+    "citations": 52,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UdXzuvkAAAAJ&pagesize=100&citation_for_view=UdXzuvkAAAAJ:Tyk-4Ss8FVUC",
+    "citation_id": "UdXzuvkAAAAJ:Tyk-4Ss8FVUC",
     "year": "2026"
   }
 }
