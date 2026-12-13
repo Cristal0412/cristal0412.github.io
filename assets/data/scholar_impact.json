@@ -9,8 +9,8 @@
     "h_index": 2,
     "i10_index": 2,
     "paper_count": 7,
-    "updated": "2026-12-11",
-    "updated_at_utc": "2026-12-12T05:53:48+00:00",
+    "updated": "2026-12-12",
+    "updated_at_utc": "2026-12-13T04:30:33+00:00",
     "source": "Google Scholar public profile"
   },
   "history": [
@@ -81,9 +81,13 @@
     {
       "date": "2026-12-11",
       "total_citations": 99
+    },
+    {
+      "date": "2026-12-12",
+      "total_citations": 99
     }
   ],
-  "chart_points": "0,60 19,60 38,54 56,54 75,52 94,51 112,40 131,33 150,33 169,30 188,30 206,30 225,19 244,16 262,16 281,15 300,10",
+  "chart_points": "0,60 18,60 35,54 53,54 71,52 88,51 106,40 124,33 141,33 159,30 176,30 194,30 212,19 229,16 247,16 265,15 282,10 300,10",
   "top_paper": {
     "title": "Agent harness engineering: A survey",
     "citations": 52,
