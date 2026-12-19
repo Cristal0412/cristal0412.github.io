@@ -5,12 +5,12 @@
     "scholar_url": "https://scholar.google.com/citations?user=UdXzuvkAAAAJ&hl=en&pagesize=100"
   },
   "summary": {
-    "total_citations": 101,
+    "total_citations": 102,
     "h_index": 2,
     "i10_index": 2,
     "paper_count": 7,
-    "updated": "2026-12-18",
-    "updated_at_utc": "2026-12-18T17:43:33+00:00",
+    "updated": "2026-12-19",
+    "updated_at_utc": "2026-12-19T17:08:16+00:00",
     "source": "Google Scholar public profile"
   },
   "history": [
@@ -93,12 +93,16 @@
     {
       "date": "2026-12-18",
       "total_citations": 101
+    },
+    {
+      "date": "2026-12-19",
+      "total_citations": 102
     }
   ],
-  "chart_points": "0,60 16,60 32,54 47,54 63,53 79,51 95,41 111,35 126,35 142,32 158,32 174,32 189,22 205,19 221,19 237,17 253,13 268,13 284,11 300,10",
+  "chart_points": "0,60 15,60 30,54 45,54 60,53 75,51 90,41 105,36 120,36 135,33 150,33 165,33 180,23 195,20 210,20 225,19 240,14 255,14 270,13 285,11 300,10",
   "top_paper": {
     "title": "Agent harness engineering: A survey",
-    "citations": 52,
+    "citations": 53,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UdXzuvkAAAAJ&pagesize=100&citation_for_view=UdXzuvkAAAAJ:Tyk-4Ss8FVUC",
     "citation_id": "UdXzuvkAAAAJ:Tyk-4Ss8FVUC",
     "year": "2026"
